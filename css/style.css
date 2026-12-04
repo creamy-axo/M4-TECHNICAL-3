@@ -1,0 +1,341 @@
+/* =========================================
+   Base & Custom Properties
+   ========================================= */
+:root {
+  --bg-page: #f4f9fd;
+  --bg-surface: #ffffff;
+  --primary: #1d6fa5;
+  --primary-dark: #134e75;
+  --accent-soft: #d9edf8;
+  --text-main: #102a43;
+  --text-muted: #486581;
+  --border-light: #bcccdc;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+}
+
+/* =========================================
+   Milestone 1: Flexbox Navigation (1D Flow)
+   ========================================= */
+.site-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background-color: var(--bg-surface);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  text-decoration: none;
+}
+
+.nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 0.75rem;
+  list-style: none;
+}
+
+.nav-link {
+  text-decoration: none;
+  color: var(--text-main);
+  font-weight: 500;
+  padding: 0.4rem 0.75rem;
+  border-radius: 6px;
+}
+
+.nav-link.active:not(.btn-nav) {
+  background-color: var(--accent-soft);
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+.btn-nav {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+/* =========================================
+   Hero & Subpage Headers
+   ========================================= */
+.hero,
+.page-header {
+  padding: 3rem 1.5rem 2rem;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.eyebrow {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--primary);
+  margin-bottom: 0.5rem;
+}
+
+.hero h1,
+.page-header h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin-bottom: 1rem;
+  max-width: 24ch;
+}
+
+.hero-sub {
+  color: var(--text-muted);
+  margin-bottom: 1.75rem;
+  max-width: 58ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 0.75rem 1.4rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: var(--accent-soft);
+  color: var(--primary-dark);
+}
+
+/* =========================================
+   Milestone 2: CSS Grid Sections (2D Rows/Cols)
+   ========================================= */
+.content-section {
+  padding: 1.5rem 1.5rem 4rem;
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.content-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.projects-grid,
+.about-grid,
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.card-tag {
+  align-self: flex-start;
+  font-size: 0.75rem;
+  font-weight: 700;
+  background-color: var(--accent-soft);
+  color: var(--primary-dark);
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  margin-bottom: 0.75rem;
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.6rem;
+}
+
+.card p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  flex-grow: 1;
+}
+
+.card-link {
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.skill-list,
+.contact-details {
+  list-style: none;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.skill-list li {
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--bg-page);
+}
+
+.contact-details li {
+  margin-bottom: 0.75rem;
+}
+
+.contact-details a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Contact Form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1.75rem 1.5rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-light);
+  font-size: 0.9rem;
+  background-color: var(--bg-surface);
+}
+
+/* =========================================
+   Milestone 3: Content-Driven Media Queries
+   ========================================= */
+
+/* 600px: Brand name and all 4 nav links sit comfortably on one horizontal row */
+@media (min-width: 600px) {
+  .site-header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1.25rem 2rem;
+  }
+}
+
+/* 720px: Single-column cards exceed comfortable reading width; split into 2 columns */
+@media (min-width: 720px) {
+  .hero,
+  .page-header {
+    padding: 4.5rem 2rem 2.5rem;
+  }
+
+  .hero h1,
+  .page-header h1 {
+    font-size: 2.65rem;
+  }
+
+  .content-section {
+    padding: 2rem 2rem 5rem;
+  }
+
+  .projects-grid,
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* 1024px: Viewport accommodates 3 equal card columns without cramping text */
+@media (min-width: 1024px) {
+  .projects-grid,
+  .about-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* =========================================
+   Milestone 4: Transitions & Reduced Motion
+   ========================================= */
+.nav-link,
+.btn-nav,
+.btn-primary,
+.btn-secondary,
+.card,
+.card-link {
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav-link:hover:not(.btn-nav) {
+  background-color: var(--accent-soft);
+}
+
+.btn-nav:hover,
+.btn-primary:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-secondary:hover {
+  background-color: #c2e2f4;
+  transform: translateY(-2px);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(16, 42, 67, 0.08);
+}
+
+.card-link:hover {
+    

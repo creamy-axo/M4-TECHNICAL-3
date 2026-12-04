@@ -1,1 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Gabby Dela Cruz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Gabby Dela Cruz</a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <ul class="nav-list">
+        <li><a href="index.html" class="nav-link">Projects</a></li>
+        <li><a href="aboutme.html" class="nav-link">About Me</a></li>
+        <li><a href="skills.html" class="nav-link">Skills</a></li>
+        <li><a href="contact.html" class="nav-link btn-nav active" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
 
+  <main>
+    <section class="page-header">
+      <p class="eyebrow">Let's Connect</p>
+      <h1>Contact Me</h1>
+      <p class="hero-sub">Available for marketing collaborations, web projects, and student organization inquiries.</p>
+    </section>
+
+    <section class="content-section">
+      <div class="contact-grid">
+        <article class="card">
+          <div class="card-tag">Direct Details</div>
+          <h3>Reach Out Directly</h3>
+          <ul class="contact-details">
+            <li><strong>Name:</strong> Gabby Dela Cruz</li>
+            <li><strong>Program:</strong> BSBA-MMMD, FEU Diliman</li>
+            <li><strong>Mobile:</strong> <a href="tel:+639663327257">0966 332 7257</a></li>
+            <li><strong>Email:</strong> <a href="mailto:lsdelacruz@feudiliman.edu.ph">lsdelacruz@feudiliman.edu.ph</a></li>
+          </ul>
+          <a href="index.html" class="card-link">Back to Projects &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div class="card-tag">Quick Message</div>
+          <h3>Send a Note</h3>
+          <form class="contact-form" action="mailto:lsdelacruz@feudiliman.edu.ph" method="post" enctype="text/plain">
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input type="text" id="sender-name" name="name" placeholder="Juan Dela Cruz" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input type="email" id="sender-email" name="email" placeholder="you@example.com" required>
+            </div>
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="4" placeholder="Hi Gabby, I'd love to connect about..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Gabby Dela Cruz &bull; BSBA-MMMD, FEU Diliman &bull; <a href="aboutme.html">About Me</a></p>
+  </footer>
+</body>
+</html>
